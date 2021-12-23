@@ -1,0 +1,1 @@
+De algemene testen bevinden zich hier, onder andere de Integratie test en Performance test.
